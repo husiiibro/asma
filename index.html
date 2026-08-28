@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Asma — Happy Birthday 💌</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="confettiCanvas"></canvas>
+<div class="floating-hearts" aria-hidden="true"></div>
+
+<main class="stage">
+  <div class="top-note">A tiny internet corner made especially for you, Asma ♡</div>
+  <section class="card" id="card">
+    <div class="glow"></div>
+    <div class="doodle d1">♡</div><div class="doodle d2">✦</div><div class="doodle d3">✧</div>
+    <div class="doodle d4">♡</div><div class="doodle d5">✿</div><div class="doodle d6">☁</div>
+    <div class="doodle d7">🐧</div>
+
+    <div class="screen active" id="s1">
+      <div class="eyebrow">pssst... Asma 👀</div>
+      <h1 class="hero-title">I made you<br><span>something.</span></h1>
+      <p class="lead">It may be a little silly. It may be a little cheesy.<br>But it is very, very you. 💗</p>
+      <div class="gift-box" id="giftClick" role="button" tabindex="0" aria-label="Open your birthday gift">🎁</div>
+      <button class="btn btn-yes" id="openBtn">open my gift ♡</button>
+      <p class="tiny-hint">go on... I spent way too long on this 😭</p>
+    </div>
+
+    <div class="screen" id="s2">
+      <div class="eyebrow">first things first</div>
+      <h2>Happy Birthday,<br><span class="pink">Asma!</span> 🎂</h2>
+      <div class="birthday-number">♡</div>
+      <p class="lead">Before anything else, I need you to know one thing:</p>
+      <div class="big-message">I'm really, really glad<br>you exist.</div>
+      <button class="btn btn-yes nav-continue" id="s2Continue">keep going →</button>
+    </div>
+
+    <div class="screen" id="s3">
+      <div class="eyebrow">a very important question</div>
+      <h2>Will you accept<br>this birthday love?</h2>
+      <div class="bunny">🐰🐧</div>
+      <div class="btn-row">
+        <button class="btn btn-yes" id="yesBtn">YES OBVIOUSLY 💗</button>
+        <button class="btn btn-no" id="noBtn">no</button>
+      </div>
+      <p class="tiny-hint">(the no button is feeling a little shy)</p>
+    </div>
+
+    <div class="screen" id="s3b">
+      <div class="eyebrow">good choice 😌</div>
+      <h2>Pick a little<br>birthday note</h2>
+      <div class="note-picks">
+        <button class="note-pick" data-msg="You make ordinary days feel a little more special just by being in them. ♡">🐧💌<span>for you</span></button>
+        <button class="note-pick" data-msg="I hope this year gives you a thousand reasons to smile and absolutely no reason to doubt yourself. ✨">🐧🌷<span>a wish</span></button>
+        <button class="note-pick" data-msg="No matter how chaotic life gets, I hope you always know you have someone cheering for you. 🎀">🐧🎀<span>a reminder</span></button>
+      </div>
+      <div class="pick-message" id="pickMsg"></div>
+      <button class="btn btn-yes nav-continue hidden" id="s3bContinue">next little thing →</button>
+    </div>
+
+    <div class="screen" id="s4">
+      <div class="eyebrow">make a wish</div>
+      <h2>Close your eyes<br>for a second. ✨</h2>
+      <button class="cake" id="cakeClick" aria-label="Make a birthday wish">🐧🎂</button>
+      <p class="click-hint">tap the cake when you've made your wish</p>
+      <div class="wish-msg" id="wishMsg">wish granted. 💫 now go make it happen.</div>
+      <button class="btn btn-yes nav-continue hidden" id="s4Continue">I have a feeling →</button>
+    </div>
+
+    <div class="screen" id="s5">
+      <div class="eyebrow">okay, serious moment</div>
+      <h2>A few things<br>I hope you never forget</h2>
+      <div class="reasons">
+        <div class="reason"><b>01</b><span>You are so much more loved than you realise.</span></div>
+        <div class="reason"><b>02</b><span>You don't have to have everything figured out.</span></div>
+        <div class="reason"><b>03</b><span>Your presence genuinely makes a difference.</span></div>
+        <div class="reason"><b>04</b><span>You deserve people who choose you back.</span></div>
+        <div class="reason"><b>05</b><span>You are allowed to be proud of yourself.</span></div>
+        <div class="reason"><b>06</b><span>And please never stop being wonderfully you.</span></div>
+      </div>
+      <button class="btn btn-yes nav-continue" id="s5Continue">one last page ♡</button>
+    </div>
+
+    <div class="screen letter-screen" id="s6">
+      <div class="letter-paper">
+        <div class="letter-top">a little letter for Asma</div>
+        <h2>Happy Birthday, my favourite human. ♡</h2>
+        <p class="letter-text">
+          I don't think a website, a birthday message, or even a hundred paragraphs could properly explain how much I appreciate having you in my life. But obviously, I'm going to try anyway. 😭<br><br>
+          I hope this new year of your life is soft with you. I hope it brings you happiness that feels easy, people who make you feel safe and appreciated, opportunities that make you excited, and memories that you'll still be smiling about years from now.<br><br>
+          Thank you for being exactly who you are — for the laughs, the random conversations, the chaos, the little moments, and all the memories we've made. You have no idea how many ordinary moments become better simply because you're part of them.<br><br>
+          So today, please celebrate yourself. Be proud of how far you've come. Dream ridiculously big. Laugh way too much. Eat something amazing. And remember that there is someone out here who is genuinely rooting for you. Always. 💗
+        </p>
+        <div class="signature">with way too much love,<br><span>your idiot ♡</span></div>
+      </div>
+      <button class="btn btn-yes nav-continue" id="s6Continue">one more thing 👀</button>
+    </div>
+
+    <div class="screen" id="s8">
+      <div class="eyebrow">this one is interactive</div>
+      <h2>Give Asma<br>a giant hug 🫂</h2>
+      <button class="hug" id="hugClick" aria-label="Give a virtual hug">🐧🫂</button>
+      <div class="hug-msg" id="hugMsg">HUG DELIVERED 💗<br><span>with extra squish.</span></div>
+      <button class="btn btn-yes nav-continue hidden" id="finalBtn">okay... reveal it ✨</button>
+    </div>
+
+    <div class="screen final-screen" id="s9">
+      <div class="fireworks">✦　✧　✦</div>
+      <div class="eyebrow">for you, Asma</div>
+      <h1>Happy Birthday<br><span>ASMA! 🎉</span></h1>
+      <p class="final-copy">May this year be ridiculously kind to you.<br>And may you always remember how special you are. ♡</p>
+      <div class="balloons">🐧🎈　🎀　🎈🐧</div>
+      <div class="secret-box">P.S. this whole thing was made just for you.<br><b>Yes, I really did all this. 😭</b></div>
+      <button class="btn btn-yes" id="replayBtn">start from the beginning ↺</button>
+    </div>
+
+    <div class="dots" id="dots"></div>
+  </section>
+  <div class="footer-note">made with love, chaos & far too much time ♡</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
